@@ -1,0 +1,18 @@
+{
+  "appName": {
+    "message": "Neoxtract – Link & Email Extractor",
+    "description": "Extension name"
+  },
+  "appShortName": {
+    "message": "Neoxtract",
+    "description": "Short name for toolbar"
+  },
+  "appDesc": {
+    "message": "Extract links & emails from any webpage. Export to Excel/JSON. Fast, private, no tracking.",
+    "description": "Extension description"
+  },
+  "actionTitle": {
+    "message": "Open Neoxtract",
+    "description": "Action tooltip"
+  }
+}
